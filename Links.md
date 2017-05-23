@@ -1,0 +1,1 @@
+[npm page](https://www.npmjs.com/package/cqrs-react-router)
