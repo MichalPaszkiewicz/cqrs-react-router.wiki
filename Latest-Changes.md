@@ -1,5 +1,3 @@
-# latest changes #
-
 ## 2.0.3 ##
 React components (and therefore also cqrs-react-router pages) require subscription on mounting and should unsubscribe when unmounted.
 
