@@ -1,3 +1,6 @@
+## 2.0.8 ##
+`IAmAValueObject` interface now exists, forcing you to implement `equals(other: T)`
+
 ## 2.0.5 ##
 Replay of navigations completed with `Link` components can now be replayed
 
