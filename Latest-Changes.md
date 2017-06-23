@@ -1,3 +1,6 @@
+## 2.0.9 ##
+`ApplicationService.Instance.onCommandValidated(callback)` allows a callback that can be fired between command validation and command handling when `ApplicationService.Instance.handleCommand(command)` is triggered
+
 ## 2.0.8 ##
 `IAmAValueObject` interface now exists, forcing you to implement `equals(other: T)`
 
