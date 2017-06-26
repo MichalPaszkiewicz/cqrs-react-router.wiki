@@ -1,3 +1,7 @@
+## 2.0.12 ##
+`ApplicationService.Instance.replayUpTo(domainEvent, msInterval, inclusive)` and 
+`ApplicationService.Instance.hardReplayUpTo(domainEvent, msInterval, inclusive)` now allow you to replay your events up to, or just before a particular domain event.
+
 ## 2.0.9 ##
 `ApplicationService.Instance.onCommandValidated(callback)` allows a callback that can be fired between command validation and command handling when `ApplicationService.Instance.handleCommand(command)` is triggered
 
